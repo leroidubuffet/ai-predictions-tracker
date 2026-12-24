@@ -36,11 +36,21 @@ reminders:
   - elapsed_366
   - elapsed_549
   - elapsed_732
+  2025-06-10-sam-altman-gentle-singularity.yaml:
+  - 7
   2025-06-15-allison-kirkby-bt-deeper-cuts.yaml:
   - anniversary_1
   2025-11-26-enrique-lores-hp-ai-layoffs.yaml:
   - 730
   - anniversary_1
+  2025-12-28-geoffrey-hinton-jobs-2026.yaml:
+  - 7
+  2026-01-02-gary-marcus-trump-ai-backlash.yaml:
+  - 7
+  2026-01-02-matt-calkins-best-worst-ai-year.yaml:
+  - 7
+  2026-01-23-elon-musk-surpass-human-intelligence-2026.yaml:
+  - 7
   2026-02-12-mustafa-suleyman-white-collar-automation.yaml:
   - 365
   2026-03-20-jensen-huang-nvidia-digital-employees.yaml:
@@ -51,6 +61,10 @@ reminders:
   - 30
   2026-05-17-dario-amodei-software-cheap-jobs.yaml:
   - elapsed_183
+  2026-05-18-elon-musk-neuralink-blindsight.yaml:
+  - 7
+  2026-05-18-elon-musk-tesla-fsd-widespread.yaml:
+  - 7
   2026-06-22-elon-musk-ai-exceeds-human-intelligence.yaml:
   - 1825
   2026-07-14-demis-hassabis-agi-few-years.yaml:
