@@ -22,6 +22,7 @@ reminders:
   - elapsed_3660
   2023-09-08-elon-musk-agi-2025.yaml:
   - anniversary_3
+  - 1095
   2023-11-29-jensen-huang-agi-five-years.yaml:
   - anniversary_3
   - 730
@@ -31,6 +32,7 @@ reminders:
   2024-06-29-ray-kurzweil-agi-2029-guardian.yaml:
   - elapsed_365
   - anniversary_2
+  - 1095
   2024-09-23-dario-amodei-powerful-ai-two-years.yaml:
   - elapsed_183
   - elapsed_366
@@ -39,8 +41,10 @@ reminders:
   2025-06-10-sam-altman-gentle-singularity.yaml:
   - 7
   - 1
+  - expired
   2025-06-15-allison-kirkby-bt-deeper-cuts.yaml:
   - anniversary_1
+  - 1460
   2025-11-26-enrique-lores-hp-ai-layoffs.yaml:
   - 730
   - anniversary_1
@@ -48,31 +52,47 @@ reminders:
   - 7
   - anniversary_1
   - 1
+  - expired
+  2026-01-01-amodei-country-geniouses.yaml:
+  - anniversary_1
+  - 365
   2026-01-02-gary-marcus-trump-ai-backlash.yaml:
   - 7
   - 1
+  - expired
   2026-01-02-matt-calkins-best-worst-ai-year.yaml:
   - 7
   - 1
+  - expired
   2026-01-23-elon-musk-surpass-human-intelligence-2026.yaml:
   - 7
   - 1
+  - expired
   2026-02-12-mustafa-suleyman-white-collar-automation.yaml:
   - 365
   2026-03-20-jensen-huang-nvidia-digital-employees.yaml:
   - elapsed_183
+  2026-04-08-mustafa-suleyman-1000x-compute-2028.yaml:
+  - 730
   2026-04-29-Elon-Musk-AGI-2025.yaml:
   - expired
+  2026-05-04-jack-clark-auto-rd.yaml:
+  - 730
   2026-05-08-ethan-mollic-mythos.yaml:
   - 30
+  - 7
+  2026-05-10-steyerhart-superintelligence-2029.yaml:
+  - 1095
   2026-05-17-dario-amodei-software-cheap-jobs.yaml:
   - elapsed_183
   2026-05-18-elon-musk-neuralink-blindsight.yaml:
   - 7
   - 1
+  - expired
   2026-05-18-elon-musk-tesla-fsd-widespread.yaml:
   - 7
   - 1
+  - expired
   2026-06-22-elon-musk-ai-exceeds-human-intelligence.yaml:
   - 1825
   2026-07-14-demis-hassabis-agi-few-years.yaml:
